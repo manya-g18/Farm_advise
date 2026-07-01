@@ -1,0 +1,90 @@
+body {
+  font-family: Poppins, sans-serif;
+  margin: 20px;
+  background: #f5f5f5;
+}
+
+h1 {
+  text-align: center;
+  color: #2b7a0b;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+button {
+  background: #2b7a0b;
+  border: none;
+  padding: 10px 15px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #1e5d07;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  margin-top: 15px;
+}
+
+.cropCard img {
+  width: 100%;
+  border-radius: 10px;
+  height: 140px;
+  object-fit: cover;
+}
+
+.cropCard h3 {
+  margin: 8px 0 4px;
+}
+
+.list {
+  margin-top: 20px;
+}
+
+.list div {
+  background: white;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.07);
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-4px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+.badge {
+  padding: 4px 10px;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+}
+
+.badge.oversupply {
+  background-color: #e63946;
+}
+
+.badge.undersupply {
+  background-color: #ffb703;
+}
+
+.badge.stable {
+  background-color: #2a9d8f;
+}
